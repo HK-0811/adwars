@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AdWars Rival Lock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/ui/ui.css">
+  </head>
+  <body data-page="competitors">
+    <aside class="tactical-sidebar" aria-label="Primary navigation">
+      <div class="tactical-brand">
+        <div class="tactical-brand-mark">
+          <span class="material-symbols-outlined" aria-hidden="true">shield_with_heart</span>
+          <strong>Strategic Vanguard</strong>
+        </div>
+        <p>OP_CODE: RED_SKY</p>
+      </div>
+      <nav class="tactical-nav">
+        <a class="tactical-nav-item" data-nav="home" href="/">
+          <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+          <span>Command</span>
+        </a>
+        <a class="tactical-nav-item is-active" data-nav="competitors" href="/competitors">
+          <span class="material-symbols-outlined" aria-hidden="true">radar</span>
+          <span>Intel</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="battle" href="/battle">
+          <span class="material-symbols-outlined" aria-hidden="true">query_stats</span>
+          <span>Telemetry</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="results" href="/results">
+          <span class="material-symbols-outlined" aria-hidden="true">history_edu</span>
+          <span>Payload</span>
+        </a>
+      </nav>
+      <a class="tactical-sidebar-cta" href="#rival-lock">Lock Rival</a>
+    </aside>
+
+    <header class="tactical-topbar">
+      <div>
+        <div class="topbar-meta">Live Brand Combat Console</div>
+        <div class="topbar-title">War Mode</div>
+      </div>
+      <div class="topbar-actions">
+        <span id="topbar-phase-pill" class="topbar-pill">Phase 02: Rival Lock</span>
+        <span id="topbar-mode-pill" class="topbar-pill">War Doctrine</span>
+        <span id="topbar-context-pill" class="topbar-pill is-live">Awaiting Target</span>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <div class="page-stack">
+        <section id="rival-lock" class="page-section">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Phase 02: Rival Lock</div>
+              <h1>Select The Opponent</h1>
+              <p>Review the researched challenger, compare the rival shortlist, and launch either a war-mode roast or a professional positioning battle.</p>
+            </div>
+            <div class="chip-row">
+              <span id="brand-a-name-chip" class="chip">Brand A</span>
+              <span id="selected-mode-chip" class="chip">Doctrine: War</span>
+            </div>
+          </div>
+
+          <div id="global-banner" class="banner" data-visible="false" data-tone="info" style="margin-bottom:18px;">
+            <span id="global-banner-text" class="banner-message">Target shortlist ready.</span>
+            <span id="global-banner-meta" class="banner-meta">Select a rival to continue.</span>
+          </div>
+
+          <div class="competitor-layout">
+            <article id="brand-a-card" class="brand-card panel"></article>
+
+            <div class="versus-column">
+              <div class="versus-sword" aria-hidden="true">&#9876;</div>
+              <div class="versus-label">VS</div>
+            </div>
+
+            <section class="panel">
+              <div class="section-head" style="margin-bottom:18px;">
+                <div>
+                  <div class="eyebrow">Target Queue</div>
+                  <h3>Rival Shortlist</h3>
+                </div>
+              </div>
+              <div id="competitor-list" class="competitor-list"></div>
+              <div class="mode-row" style="margin-top:18px;">
+                <button id="launch-professional-button" class="button button-primary" type="button">
+                  Professional Positioning
+                </button>
+                <button id="launch-war-button" class="button button-war" type="button">
+                  Engage War Mode
+                </button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/ui/app.js"></script>
+  </body>
+</html>

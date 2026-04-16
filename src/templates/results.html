@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AdWars Campaign Payload</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/ui/ui.css">
+  </head>
+  <body data-page="results">
+    <aside class="tactical-sidebar" aria-label="Primary navigation">
+      <div class="tactical-brand">
+        <div class="tactical-brand-mark">
+          <span class="material-symbols-outlined" aria-hidden="true">shield_with_heart</span>
+          <strong>Strategic Vanguard</strong>
+        </div>
+        <p>OP_CODE: RED_SKY</p>
+      </div>
+      <nav class="tactical-nav">
+        <a class="tactical-nav-item" data-nav="home" href="/">
+          <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+          <span>Command</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="competitors" href="/competitors">
+          <span class="material-symbols-outlined" aria-hidden="true">radar</span>
+          <span>Intel</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="battle" href="/battle">
+          <span class="material-symbols-outlined" aria-hidden="true">query_stats</span>
+          <span>Telemetry</span>
+        </a>
+        <a class="tactical-nav-item is-active" data-nav="results" href="/results">
+          <span class="material-symbols-outlined" aria-hidden="true">history_edu</span>
+          <span>Payload</span>
+        </a>
+      </nav>
+      <a class="tactical-sidebar-cta" href="#campaign-payload">Review Payload</a>
+    </aside>
+
+    <header class="tactical-topbar">
+      <div>
+        <div class="topbar-meta">Live Brand Combat Console</div>
+        <div class="topbar-title">War Mode</div>
+      </div>
+      <div class="topbar-actions">
+        <span id="topbar-phase-pill" class="topbar-pill">Phase 04: Campaign Payload</span>
+        <span id="topbar-mode-pill" class="topbar-pill">War Doctrine</span>
+        <span id="topbar-context-pill" class="topbar-pill is-live">Operation Pending</span>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <div class="page-stack">
+        <section id="campaign-payload" class="page-section">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Phase 04: Campaign Payload</div>
+              <h1>Campaign Results</h1>
+              <p>Review the full poster and reel payloads side by side, refine poster art direction, and move into verdict analysis.</p>
+            </div>
+            <div class="chip-row">
+              <button id="judge-battle-button" class="button button-primary" type="button">Run Verdict</button>
+            </div>
+          </div>
+
+          <div id="global-banner" class="banner" data-visible="false" data-tone="info" style="margin-bottom:18px;">
+            <span id="global-banner-text" class="banner-message">Loading campaign payload...</span>
+            <span id="global-banner-meta" class="banner-meta">Operation pending.</span>
+          </div>
+
+          <div class="results-control-bar">
+            <div id="results-brand-tabs" class="results-brand-tabs"></div>
+            <div class="chip-row">
+              <span class="chip">Feed Posters</span>
+              <span class="chip">Hero Reel</span>
+              <span class="chip">Copy Library On Demand</span>
+            </div>
+          </div>
+
+          <div class="results-grid">
+            <article id="results-brand-a" class="results-brand panel"></article>
+            <article id="results-brand-b" class="results-brand panel"></article>
+          </div>
+        </section>
+
+        <section class="page-section">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Phase 05: Deployment Analysis</div>
+              <h2>Who Won</h2>
+              <p>Review who won or run a fresh judgment pass against the winner already returned by the pipeline.</p>
+            </div>
+          </div>
+          <div id="verdict-card" class="verdict-card">
+            <h3>Deployment analysis pending.</h3>
+            <p>Once both sides are ready, the system will score creativity, effectiveness, and brand fit to pick a winner.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="image-editor-modal" class="modal" data-open="false" aria-hidden="true">
+      <div class="modal-card">
+        <div class="modal-preview">
+          <div class="section-head" style="margin-bottom:18px;">
+            <div>
+              <h3 style="margin:0;">Poster Refinement</h3>
+              <p id="editor-title">Pick a feed poster from the deployment grid.</p>
+            </div>
+            <button id="close-editor-button" class="button button-ghost" type="button">Close</button>
+          </div>
+          <img id="editor-preview-image" alt="Selected ad concept preview">
+        </div>
+        <div class="modal-controls">
+          <p>Use natural language to art-direct the selected feed poster. Example prompts: "make it more savage", "push the competitor into the background", "turn the palette blood red".</p>
+          <textarea
+            id="image-edit-instruction"
+            class="editor-input"
+            rows="10"
+            placeholder="Make the competitor look rattled. Increase contrast. Add more motion and a bolder text area."
+          ></textarea>
+          <div class="action-row" style="margin-top:16px;">
+            <button id="edit-image-button" class="button button-primary" type="button">Render Edit</button>
+            <button id="editor-cancel-button" class="button button-ghost" type="button">Abort</button>
+          </div>
+          <div class="system-line" style="margin-top:16px;">The editor updates the selected feed poster in place.</div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/ui/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AdWars Battle Telemetry</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/ui/ui.css">
+  </head>
+  <body data-page="battle">
+    <aside class="tactical-sidebar" aria-label="Primary navigation">
+      <div class="tactical-brand">
+        <div class="tactical-brand-mark">
+          <span class="material-symbols-outlined" aria-hidden="true">shield_with_heart</span>
+          <strong>Strategic Vanguard</strong>
+        </div>
+        <p>OP_CODE: RED_SKY</p>
+      </div>
+      <nav class="tactical-nav">
+        <a class="tactical-nav-item" data-nav="home" href="/">
+          <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+          <span>Command</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="competitors" href="/competitors">
+          <span class="material-symbols-outlined" aria-hidden="true">radar</span>
+          <span>Intel</span>
+        </a>
+        <a class="tactical-nav-item is-active" data-nav="battle" href="/battle">
+          <span class="material-symbols-outlined" aria-hidden="true">query_stats</span>
+          <span>Telemetry</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="results" href="/results">
+          <span class="material-symbols-outlined" aria-hidden="true">history_edu</span>
+          <span>Payload</span>
+        </a>
+      </nav>
+      <a class="tactical-sidebar-cta" href="#battle-room">View Telemetry</a>
+    </aside>
+
+    <header class="tactical-topbar">
+      <div>
+        <div class="topbar-meta">Live Brand Combat Console</div>
+        <div class="topbar-title">War Mode</div>
+      </div>
+      <div class="topbar-actions">
+        <span id="topbar-phase-pill" class="topbar-pill">Phase 03: Battle Telemetry</span>
+        <span id="topbar-mode-pill" class="topbar-pill">War Doctrine</span>
+        <span id="topbar-context-pill" class="topbar-pill is-live">Operation Pending</span>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <div class="page-stack">
+        <section id="battle-room" class="page-section">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Phase 03: Battle Telemetry</div>
+              <h1>Live Battle Room</h1>
+              <p>The center command feed tracks the full pipeline while both flanks expose each brand's progress in parallel.</p>
+            </div>
+            <div class="chip-row">
+              <span id="job-chip" class="chip">Operation pending</span>
+              <span id="live-mode-chip" class="chip">Doctrine: War</span>
+              <button id="view-results-button" class="button button-ghost" type="button">Go To Results</button>
+            </div>
+          </div>
+
+          <div id="global-banner" class="banner" data-visible="false" data-tone="info" style="margin-bottom:18px;">
+            <span id="global-banner-text" class="banner-message">Battle telemetry live.</span>
+            <span id="global-banner-meta" class="banner-meta">Waiting for the first strike.</span>
+          </div>
+
+          <div class="battle-grid">
+            <article class="brand-column panel">
+              <div class="section-head" style="margin-bottom:16px;">
+                <div>
+                  <div class="eyebrow">Flank A</div>
+                  <h3 id="live-brand-a-name">Brand A</h3>
+                </div>
+              </div>
+              <div id="brand-a-stages" class="stage-list"></div>
+            </article>
+
+            <article class="war-room panel">
+              <div class="war-room-badge" style="margin-bottom:16px;">
+                <div class="versus-sword" aria-hidden="true" style="width:64px;height:64px;">&#9876;</div>
+                <div>
+                  <div class="eyebrow">Command Feed</div>
+                  <h3 style="margin:6px 0 0;">Shared Pipeline Brain</h3>
+                </div>
+              </div>
+              <div id="war-room-callout" class="war-room-callout">Awaiting the first strike...</div>
+              <div id="shared-feed" class="feed-list" style="margin-top:16px;"></div>
+            </article>
+
+            <article class="brand-column panel">
+              <div class="section-head" style="margin-bottom:16px;">
+                <div>
+                  <div class="eyebrow">Flank B</div>
+                  <h3 id="live-brand-b-name">Brand B</h3>
+                </div>
+              </div>
+              <div id="brand-b-stages" class="stage-list"></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/ui/app.js"></script>
+  </body>
+</html>

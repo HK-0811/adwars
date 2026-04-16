@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AdWars Command</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/ui/ui.css">
+  </head>
+  <body data-page="home">
+    <aside class="tactical-sidebar" aria-label="Primary navigation">
+      <div class="tactical-brand">
+        <div class="tactical-brand-mark">
+          <span class="material-symbols-outlined" aria-hidden="true">shield_with_heart</span>
+          <strong>Strategic Vanguard</strong>
+        </div>
+        <p>OP_CODE: RED_SKY</p>
+      </div>
+      <nav class="tactical-nav">
+        <a class="tactical-nav-item is-active" data-nav="home" href="/">
+          <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+          <span>Command</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="competitors" href="/competitors">
+          <span class="material-symbols-outlined" aria-hidden="true">radar</span>
+          <span>Intel</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="battle" href="/battle">
+          <span class="material-symbols-outlined" aria-hidden="true">query_stats</span>
+          <span>Telemetry</span>
+        </a>
+        <a class="tactical-nav-item" data-nav="results" href="/results">
+          <span class="material-symbols-outlined" aria-hidden="true">history_edu</span>
+          <span>Payload</span>
+        </a>
+      </nav>
+      <a class="tactical-sidebar-cta" href="#target-acquisition">Acquire Target</a>
+    </aside>
+
+    <header class="tactical-topbar">
+      <div>
+        <div class="topbar-meta">Live Brand Combat Console</div>
+        <div class="topbar-title">War Mode</div>
+      </div>
+      <div class="topbar-actions">
+        <span id="topbar-phase-pill" class="topbar-pill">Phase 01: Command</span>
+        <span id="topbar-mode-pill" class="topbar-pill">War Doctrine</span>
+        <span id="topbar-context-pill" class="topbar-pill is-live">Awaiting Target</span>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <div class="page-stack">
+        <section id="target-acquisition" class="page-section">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="eyebrow">Phase 01: Target Acquisition</div>
+              <h1>AdWars Command</h1>
+              <p>Insert a brand URL and deploy the system. AdWars researches the target, identifies the rival, launches creative generation, and moves the full payload through dedicated command pages.</p>
+            </div>
+            <aside class="hero-stage">
+              <strong>Operational Loop</strong>
+              <div class="stat-line"><span>01</span><span>Acquire brand intelligence</span></div>
+              <div class="stat-line"><span>02</span><span>Lock the rival target</span></div>
+              <div class="stat-line"><span>03</span><span>Monitor live telemetry</span></div>
+              <div class="stat-line"><span>04</span><span>Review campaign payload</span></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-section">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Command Input</div>
+              <h2>Insert Brand URL</h2>
+              <p>Research is run first, then the interface advances to a dedicated rival-selection page.</p>
+            </div>
+          </div>
+
+          <div class="control-row">
+            <input
+              id="brand-url"
+              class="url-input"
+              type="url"
+              placeholder="Paste any brand URL, e.g. https://www.zomato.com"
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <button id="find-competitors-button" class="button button-primary" type="button">
+              Acquire Intel
+            </button>
+          </div>
+
+          <div class="chip-row" style="margin-top:16px;">
+            <button class="chip" data-clickable="true" data-example-url="https://www.zomato.com" type="button">zomato.com</button>
+            <button class="chip" data-clickable="true" data-example-url="https://www.boat-lifestyle.com" type="button">boat-lifestyle.com</button>
+            <button class="chip" data-clickable="true" data-example-url="https://www.oneplus.in" type="button">oneplus.in</button>
+          </div>
+
+          <div id="global-banner" class="banner" data-visible="false" data-tone="info" style="margin-top:18px;">
+            <span id="global-banner-text" class="banner-message">System armed.</span>
+            <span id="global-banner-meta" class="banner-meta">Awaiting target lock.</span>
+          </div>
+        </section>
+
+        <section class="summary-grid">
+          <article class="summary-card">
+            <div class="eyebrow">Research</div>
+            <strong>Dedicated intel phase</strong>
+            <p>Brand research and rival discovery complete before any battle launch happens.</p>
+          </article>
+          <article class="summary-card">
+            <div class="eyebrow">Telemetry</div>
+            <strong>Separate live battle room</strong>
+            <p>Progress logs and agent stages no longer compete with results for screen space.</p>
+          </article>
+          <article class="summary-card">
+            <div class="eyebrow">Payload</div>
+            <strong>Results page built for review</strong>
+            <p>Poster copy, hero reels, editing, and verdicts now fit in a dedicated deployment view.</p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/ui/app.js"></script>
+  </body>
+</html>
